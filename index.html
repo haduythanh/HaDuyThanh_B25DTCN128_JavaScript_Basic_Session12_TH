@@ -63,12 +63,12 @@
 
       let total = 0;
       for (let i = 0; i < products.length; i++) {
-        total += products[i].price;
+        if (products[i].inStock === true) {
+          total += products[i].price;
+        }
       }
-      console.log(
-        "Tổng giá trị bằng tiền của các mặt hàng còn trong kho :",
-        total,
-      );
+      console.log("Tổng giá trị các mặt hàng còn trong kho:", total);
     </script>
   </body>
 </html>
+
